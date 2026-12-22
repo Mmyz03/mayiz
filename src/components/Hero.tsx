@@ -62,11 +62,6 @@ export const Hero: React.FC = () => {
           {/* Right Column: Medium-Small Portrait in Clean Modern Frame */}
           <div className="hero-portrait-companion reveal-item reveal-delay-2">
             <div className="portrait-modern-frame">
-              {/* Subtle Minimal Corner Accent */}
-              <div className="portrait-frame-accent" aria-hidden="true">
-                <span className="portrait-frame-sparkle">✦</span>
-              </div>
-
               {/* Photo Container */}
               <div className="portrait-photo-container">
                 <img
